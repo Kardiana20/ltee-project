@@ -34,3 +34,5 @@ Source of the sample information: Data Carpentry, *Wrangling Genomics*,
 BioProject PRJNA295606.
 
 The reads were trimmed and subsampled by Data Carpentry.
+
+The reads were trimmed and subsampled by Data Carpentry.
